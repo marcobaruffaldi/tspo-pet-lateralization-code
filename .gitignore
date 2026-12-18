@@ -2,5 +2,6 @@
 *.jasp
 *.xlsx
 *.csv
-results/
+results/*
+!results/regional_summary.csv
 .DS_Store
