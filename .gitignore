@@ -1,0 +1,6 @@
+*.mat
+*.jasp
+*.xlsx
+*.csv
+results/
+.DS_Store
